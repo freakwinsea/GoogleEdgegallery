@@ -18,6 +18,7 @@ gson = "2.12.1"
 lifecycleProcess = "2.8.7"
 protobuf = "0.9.5"
 protobufJavaLite = "4.26.1"
+room = "2.8.3"
 #noinspection GradleDependency
 litertlm = "0.0.0-alpha05"
 commonmark = "1.0.0-alpha02"
@@ -35,8 +36,12 @@ googleService = "4.4.3"
 firebaseBom = "33.16.0"
 exifinterface = "1.4.1"
 securityCrypto = "1.1.0"
+ksp = "2.1.0-1.0.29"
 
 [libraries]
+androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
+androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
+androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
@@ -92,3 +97,4 @@ protobuf = {id = "com.google.protobuf", version.ref = "protobuf"}
 hilt-application = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
 oss-licenses = {id = "com.google.android.gms.oss-licenses-plugin", version.ref = "ossLicenses"}
 google-services = { id = "com.google.gms.google-services", version.ref = "googleService" }
+google-ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
